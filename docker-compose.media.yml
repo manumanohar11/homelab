@@ -246,7 +246,7 @@ services:
     extends:
       file: docker-compose.common.yml
       service: _service-medium
-    image: ghcr.io/jorenn92/maintainerr:latest
+    image: ghcr.io/maintainerr/maintainerr:latest
     container_name: maintainerr
     environment:
       TZ: ${TZ}
